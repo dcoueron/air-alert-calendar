@@ -6,35 +6,51 @@ METHOD:PUBLISH
 X-WR-CALNAME:Wingfoil — Grand vent
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (13-16 n
- ds NW)
-DTSTART:20261222T080000Z
-DTEND:20261222T130000Z
-DTSTAMP:20261222T215433Z
-UID:b58c9f14b68d817a8516db9a46bec72f0244ab0c@air-alert
+SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (13-15 n
+ ds SW)
+DTSTART:20261223T080000Z
+DTEND:20261223T110000Z
+DTSTAMP:20261223T121819Z
+UID:6a74c4275f775e5bbdea88d908fb3bba3843735a@air-alert
 ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/sai
  nt-brevin-les-pins-les-rochelets.png
-DESCRIPTION:Vent prévu : 13-16 nds\, direction moyenne NW.\nRafales max :
-  20 nds.\nPrévision Open-Meteo générée le 2026-12-22T21:54:33.050725+0
+DESCRIPTION:Vent prévu : 13-15 nds\, direction moyenne SW.\nRafales max :
+  18 nds.\nPrévision Open-Meteo générée le 2026-12-23T12:18:19.476069+0
  0:00.\nGraphique complet de la prévision : https://dcoueron.github.io/air
  -alert-calendar/saint-brevin-les-pins-les-rochelets.png\nWindguru : https:
  //www.windguru.cz/48509
 LOCATION:Saint-Brévin-les-Pins (Les Rochelets)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (14-14 n
- ds SSW)
-DTSTART:20261224T120000Z
-DTEND:20261224T130000Z
-DTSTAMP:20261222T215433Z
-UID:6ec263f64e4c42baf59dbd138d03b173a85b7d9a@air-alert
+SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (13-13 n
+ ds SW)
+DTSTART:20261226T140000Z
+DTEND:20261226T150000Z
+DTSTAMP:20261223T121819Z
+UID:59c017a284944c56212f92d5be7315da8c423964@air-alert
 ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/sai
  nt-brevin-les-pins-les-rochelets.png
-DESCRIPTION:Vent prévu : 14-14 nds\, direction moyenne SSW.\nRafales max 
- : 21 nds.\nPrévision Open-Meteo générée le 2026-12-22T21:54:33.050725+
- 00:00.\nGraphique complet de la prévision : https://dcoueron.github.io/ai
- r-alert-calendar/saint-brevin-les-pins-les-rochelets.png\nWindguru : https
- ://www.windguru.cz/48509
+DESCRIPTION:Vent prévu : 13-13 nds\, direction moyenne SW.\nRafales max :
+  21 nds.\nPrévision Open-Meteo générée le 2026-12-23T12:18:19.476069+0
+ 0:00.\nGraphique complet de la prévision : https://dcoueron.github.io/air
+ -alert-calendar/saint-brevin-les-pins-les-rochelets.png\nWindguru : https:
+ //www.windguru.cz/48509
+LOCATION:Saint-Brévin-les-Pins (Les Rochelets)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (13-15 n
+ ds W)
+DTSTART:20261227T080000Z
+DTEND:20261227T100000Z
+DTSTAMP:20261223T121819Z
+UID:ff6c7860529da6d8c4575e6cc4f0d955b79fdd7f@air-alert
+ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/sai
+ nt-brevin-les-pins-les-rochelets.png
+DESCRIPTION:Vent prévu : 13-15 nds\, direction moyenne W.\nRafales max : 
+ 22 nds.\nPrévision Open-Meteo générée le 2026-12-23T12:18:19.476069+00
+ :00.\nGraphique complet de la prévision : https://dcoueron.github.io/air-
+ alert-calendar/saint-brevin-les-pins-les-rochelets.png\nWindguru : https:/
+ /www.windguru.cz/48509
 LOCATION:Saint-Brévin-les-Pins (Les Rochelets)
 END:VEVENT
 END:VCALENDAR
