@@ -6,84 +6,131 @@ METHOD:PUBLISH
 X-WR-CALNAME:Wingfoil — Grand vent
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (25-32 n
+SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (14-14 n
  ds WNW)
-DTSTART:20270101T140000Z
-DTEND:20270101T170000Z
-DTSTAMP:20270101T224129Z
-UID:d6910c923bf16e2224106ef9c8794b865c776a61@air-alert
+DTSTART:20270102T120000Z
+DTEND:20270102T130000Z
+DTSTAMP:20270102T121329Z
+UID:5b9b027a3b3c0d56333aaaa5fc0afe95d76af39c@air-alert
 ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/sai
  nt-brevin-les-pins-les-rochelets.png
-DESCRIPTION:Vent prévu : 25-32 nds\, direction moyenne WNW.\nRafales max 
- : 47 nds.\nPrévision Open-Meteo générée le 2027-01-01T22:41:29.585501+
+DESCRIPTION:Vent prévu : 14-14 nds\, direction moyenne WNW.\nRafales max 
+ : 19 nds.\nPrévision Open-Meteo générée le 2027-01-02T12:13:29.514967+
  00:00.\nGraphique complet de la prévision : https://dcoueron.github.io/ai
  r-alert-calendar/saint-brevin-les-pins-les-rochelets.png\nWindguru : https
  ://www.windguru.cz/48509
 LOCATION:Saint-Brévin-les-Pins (Les Rochelets)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (13-18 n
+SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (15-15 n
+ ds NW)
+DTSTART:20270102T150000Z
+DTEND:20270102T160000Z
+DTSTAMP:20270102T121329Z
+UID:2f258ffdea6f61d6d16bd57b944170d73703cf84@air-alert
+ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/sai
+ nt-brevin-les-pins-les-rochelets.png
+DESCRIPTION:Vent prévu : 15-15 nds\, direction moyenne NW.\nRafales max :
+  20 nds.\nPrévision Open-Meteo générée le 2027-01-02T12:13:29.514967+0
+ 0:00.\nGraphique complet de la prévision : https://dcoueron.github.io/air
+ -alert-calendar/saint-brevin-les-pins-les-rochelets.png\nWindguru : https:
+ //www.windguru.cz/48509
+LOCATION:Saint-Brévin-les-Pins (Les Rochelets)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (14-18 n
  ds SSW)
-DTSTART:20270105T090000Z
-DTEND:20270105T150000Z
-DTSTAMP:20270101T224129Z
-UID:5d42321c1c897026631362991af75f77b96c1887@air-alert
+DTSTART:20270105T080000Z
+DTEND:20270105T140000Z
+DTSTAMP:20270102T121329Z
+UID:662e591c3e25838a841d0bdbebdf64aeb9e2abc0@air-alert
 ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/sai
  nt-brevin-les-pins-les-rochelets.png
-DESCRIPTION:Vent prévu : 13-18 nds\, direction moyenne SSW.\nRafales max 
- : 27 nds.\nPrévision Open-Meteo générée le 2027-01-01T22:41:29.585501+
+DESCRIPTION:Vent prévu : 14-18 nds\, direction moyenne SSW.\nRafales max 
+ : 28 nds.\nPrévision Open-Meteo générée le 2027-01-02T12:13:29.514967+
  00:00.\nGraphique complet de la prévision : https://dcoueron.github.io/ai
  r-alert-calendar/saint-brevin-les-pins-les-rochelets.png\nWindguru : https
  ://www.windguru.cz/48509
 LOCATION:Saint-Brévin-les-Pins (Les Rochelets)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (13-17 n
+SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (13-13 n
  ds WSW)
-DTSTART:20270106T080000Z
-DTEND:20270106T150000Z
-DTSTAMP:20270101T224129Z
-UID:fcc7a70a616b9ce22ef9e2a8e5157940d6643c05@air-alert
+DTSTART:20270106T100000Z
+DTEND:20270106T110000Z
+DTSTAMP:20270102T121329Z
+UID:25e694de6ca4c36b05a3325ddccb4d1e12789c03@air-alert
 ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/sai
  nt-brevin-les-pins-les-rochelets.png
-DESCRIPTION:Vent prévu : 13-17 nds\, direction moyenne WSW.\nRafales max 
- : 32 nds.\nPrévision Open-Meteo générée le 2027-01-01T22:41:29.585501+
+DESCRIPTION:Vent prévu : 13-13 nds\, direction moyenne WSW.\nRafales max 
+ : 21 nds.\nPrévision Open-Meteo générée le 2027-01-02T12:13:29.514967+
  00:00.\nGraphique complet de la prévision : https://dcoueron.github.io/ai
  r-alert-calendar/saint-brevin-les-pins-les-rochelets.png\nWindguru : https
  ://www.windguru.cz/48509
 LOCATION:Saint-Brévin-les-Pins (Les Rochelets)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🪂 Vent fort — Plaine de Mazerolles (Sucé-sur-Erdre) (14-32 n
- ds W)
-DTSTART:20270101T080000Z
-DTEND:20270101T170000Z
-DTSTAMP:20270101T224129Z
-UID:963727313251bfab83de92bc2d5eae5d37360a92@air-alert
+SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (13-14 n
+ ds WSW)
+DTSTART:20270106T150000Z
+DTEND:20270106T170000Z
+DTSTAMP:20270102T121329Z
+UID:ff28bbb685a7a5603807227b06f4d2d30c092dcd@air-alert
+ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/sai
+ nt-brevin-les-pins-les-rochelets.png
+DESCRIPTION:Vent prévu : 13-14 nds\, direction moyenne WSW.\nRafales max 
+ : 27 nds.\nPrévision Open-Meteo générée le 2027-01-02T12:13:29.514967+
+ 00:00.\nGraphique complet de la prévision : https://dcoueron.github.io/ai
+ r-alert-calendar/saint-brevin-les-pins-les-rochelets.png\nWindguru : https
+ ://www.windguru.cz/48509
+LOCATION:Saint-Brévin-les-Pins (Les Rochelets)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🪂 Vent fort — Saint-Brévin-les-Pins (Les Rochelets) (15-16 n
+ ds WSW)
+DTSTART:20270107T080000Z
+DTEND:20270107T170000Z
+DTSTAMP:20270102T121329Z
+UID:a6eda25c955fca5e7e63dc78ed83f1b7aafc252d@air-alert
+ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/sai
+ nt-brevin-les-pins-les-rochelets.png
+DESCRIPTION:Vent prévu : 15-16 nds\, direction moyenne WSW.\nRafales max 
+ : 35 nds.\nPrévision Open-Meteo générée le 2027-01-02T12:13:29.514967+
+ 00:00.\nGraphique complet de la prévision : https://dcoueron.github.io/ai
+ r-alert-calendar/saint-brevin-les-pins-les-rochelets.png\nWindguru : https
+ ://www.windguru.cz/48509
+LOCATION:Saint-Brévin-les-Pins (Les Rochelets)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🪂 Vent fort — Plaine de Mazerolles (Sucé-sur-Erdre) (14-16 n
+ ds SSW)
+DTSTART:20270105T100000Z
+DTEND:20270105T150000Z
+DTSTAMP:20270102T121329Z
+UID:e41c8adb39e723f0c7ac6f46df50e7b5c5044164@air-alert
 ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/pla
  ine-de-mazerolles-suce-sur-erdre.png
-DESCRIPTION:Vent prévu : 14-32 nds\, direction moyenne W.\nRafales max : 
- 58 nds.\nPrévision Open-Meteo générée le 2027-01-01T22:41:29.585501+00
- :00.\nGraphique complet de la prévision : https://dcoueron.github.io/air-
- alert-calendar/plaine-de-mazerolles-suce-sur-erdre.png\nWindguru : https:/
- /www.windguru.cz/1304551
+DESCRIPTION:Vent prévu : 14-16 nds\, direction moyenne SSW.\nRafales max 
+ : 25 nds.\nPrévision Open-Meteo générée le 2027-01-02T12:13:29.514967+
+ 00:00.\nGraphique complet de la prévision : https://dcoueron.github.io/ai
+ r-alert-calendar/plaine-de-mazerolles-suce-sur-erdre.png\nWindguru : https
+ ://www.windguru.cz/1304551
 LOCATION:Plaine de Mazerolles (Sucé-sur-Erdre)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🪂 Vent fort — Plaine de Mazerolles (Sucé-sur-Erdre) (13-15 n
- ds S)
-DTSTART:20270105T110000Z
-DTEND:20270105T170000Z
-DTSTAMP:20270101T224129Z
-UID:d01d13e9304e18755c071b7b7d40c86686398d1e@air-alert
+SUMMARY:🪂 Vent fort — Plaine de Mazerolles (Sucé-sur-Erdre) (13-14 n
+ ds SW)
+DTSTART:20270107T130000Z
+DTEND:20270107T170000Z
+DTSTAMP:20270102T121329Z
+UID:30c43876657ea590639f9b2141557c2aab4055fd@air-alert
 ATTACH;FMTTYPE=image/png:https://dcoueron.github.io/air-alert-calendar/pla
  ine-de-mazerolles-suce-sur-erdre.png
-DESCRIPTION:Vent prévu : 13-15 nds\, direction moyenne S.\nRafales max : 
- 22 nds.\nCreux de 1 h dans la plage (12 nds\, hors critères).\nPrévision
-  Open-Meteo générée le 2027-01-01T22:41:29.585501+00:00.\nGraphique com
- plet de la prévision : https://dcoueron.github.io/air-alert-calendar/plai
- ne-de-mazerolles-suce-sur-erdre.png\nWindguru : https://www.windguru.cz/13
- 04551
+DESCRIPTION:Vent prévu : 13-14 nds\, direction moyenne SW.\nRafales max :
+  28 nds.\nPrévision Open-Meteo générée le 2027-01-02T12:13:29.514967+0
+ 0:00.\nGraphique complet de la prévision : https://dcoueron.github.io/air
+ -alert-calendar/plaine-de-mazerolles-suce-sur-erdre.png\nWindguru : https:
+ //www.windguru.cz/1304551
 LOCATION:Plaine de Mazerolles (Sucé-sur-Erdre)
 END:VEVENT
 END:VCALENDAR
